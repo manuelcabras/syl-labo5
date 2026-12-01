@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project integrity="d863c4f0e998d8810793f1733036202d7387603a" source="4.0.0.t" version="1.0">
+<project integrity="cd5400a6897bf88d460e784836fd5d35832390bd" source="4.0.0.t" version="1.0">
   This file is intended to be loaded by Logisim-evolution v4.0.0.t(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
@@ -496,21 +496,21 @@ end TCL_Generic;&#13;
     <a name="simulationFrequency" val="1.0"/>
     <appear>
       <rect height="3" stroke="none" width="10" x="130" y="329"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="334">blink_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="334">blink_i</text>
       <rect height="3" stroke="none" width="10" x="130" y="349"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="354">load_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="354">load_i</text>
       <rect height="3" stroke="none" width="10" x="130" y="369"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="374">enable_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="374">enable_i</text>
       <rect height="3" stroke="none" width="10" x="130" y="389"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="394">right_nLeft_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="394">right_nLeft_i</text>
       <rect height="4" stroke="none" width="10" x="130" y="408"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="414">speed_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="414">speed_i</text>
       <rect height="4" stroke="none" width="10" x="130" y="428"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="434">val_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="434">val_i</text>
       <rect height="3" stroke="none" width="10" x="130" y="449"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="454">clk_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="454">clk_i</text>
       <rect height="3" stroke="none" width="10" x="130" y="469"/>
-      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="474">rst_i</text>
+      <text dominant-baseline="central" fill="#404040" font-family="Dialog" font-size="12" text-anchor="start" x="145" y="474">rst_i</text>
       <rect fill="none" height="160" stroke="#000000" stroke-width="2" width="140" x="140" y="320"/>
       <rect fill="#a3602c" height="51" stroke="none" width="60" x="180" y="270"/>
       <polygon fill="#167d24" points="91,270 329,270 287,240 260,219 308,219 271,190 248,169 279,169 241,137 224,120 249,120 228,102 210,81 192,101 170,120 196,120 179,137 141,169 172,169 149,190 112,219 161,219 132,241" stroke="#000000"/>
@@ -896,6 +896,18 @@ end TCL_Generic;&#13;
     <a name="circuit" val="timer_28b"/>
     <a name="clabelfont" val="SansSerif bold 12"/>
     <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1040,370)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:38:50+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="e74036dd05d0c9e2359894938b010be9cca95371"/>
+      <a name="label" val="done_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="115aeb22-8485-4e40-a7e0-d0a99aa0b7c9"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
     <comp lib="0" loc="(150,260)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="date" val="2020-11-20T15:24:43+0100"/>
@@ -946,18 +958,111 @@ end TCL_Generic;&#13;
       <a name="label" val="val"/>
       <a name="width" val="28"/>
     </comp>
-    <comp lib="0" loc="(970,330)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="date" val="2020-11-20T15:38:50+0100"/>
-      <a name="facing" val="west"/>
-      <a name="integrity" val="e74036dd05d0c9e2359894938b010be9cca95371"/>
-      <a name="label" val="done_o"/>
-      <a name="labelloc" val="east"/>
-      <a name="owner" val="gaetan_matthey"/>
-      <a name="type" val="output"/>
-      <a name="uuid" val="115aeb22-8485-4e40-a7e0-d0a99aa0b7c9"/>
-      <a name="version" val="2.14.8.t"/>
+    <comp lib="0" loc="(370,240)" name="Constant">
+      <a name="width" val="28"/>
     </comp>
-    <wire from="(150,260)" to="(170,260)"/>
+    <comp lib="0" loc="(570,360)" name="Constant"/>
+    <comp lib="0" loc="(870,410)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="1" loc="(1010,370)" name="AND Gate">
+      <a name="date" val="2026-12-01T14:22:07+0100"/>
+      <a name="integrity" val="c5e192c1deaa0faf5393984441476e098ae98212"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="71e5b156-32fd-4a57-9a3e-f9423aad7939"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="1" loc="(440,370)" name="OR Gate">
+      <a name="date" val="2026-12-01T14:39:35+0100"/>
+      <a name="integrity" val="3c1c50b5cc39085f7fe10f1f0bbfc20ba3c4b0c4"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="e61f36f7-f689-4548-8549-d2762321aaa2"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="2" loc="(510,340)" name="Multiplexer">
+      <a name="date" val="2026-11-25T18:43:07+0100"/>
+      <a name="integrity" val="903525dfed43fff59709c1c97662f1775740c527"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="41d86e91-6c34-4e8e-8b65-b854ee5ff9fa"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="3" loc="(430,230)" name="Subtractor">
+      <a name="date" val="2026-11-25T18:37:21+0100"/>
+      <a name="integrity" val="3077b1e5066223c931215113ca6237258c31b99f"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="db61f25e-52a9-4372-86f4-75e479eb87f6"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="3" loc="(920,360)" name="Comparator">
+      <a name="date" val="2026-11-25T18:41:01+0100"/>
+      <a name="integrity" val="52c31592db823148b07b20282116ffe746da64ed"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="62b22820-f536-44af-94b2-305bfd5388fa"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="4" loc="(610,310)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="date" val="2026-11-25T18:31:57+0100"/>
+      <a name="integrity" val="aa095f8cc3192548b2efd9ba50a70edd875ee62e"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="9729dac4-3390-429a-94a9-242248d41277"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="28"/>
+    </comp>
+    <wire from="(1010,370)" to="(1030,370)"/>
+    <wire from="(1030,370)" to="(1030,550)"/>
+    <wire from="(1030,370)" to="(1040,370)"/>
+    <wire from="(150,260)" to="(160,260)"/>
+    <wire from="(150,340)" to="(290,340)"/>
+    <wire from="(150,370)" to="(380,370)"/>
+    <wire from="(150,410)" to="(600,410)"/>
+    <wire from="(150,440)" to="(640,440)"/>
+    <wire from="(160,260)" to="(160,310)"/>
+    <wire from="(160,260)" to="(170,260)"/>
+    <wire from="(160,310)" to="(440,310)"/>
+    <wire from="(290,340)" to="(290,450)"/>
+    <wire from="(290,450)" to="(940,450)"/>
+    <wire from="(360,110)" to="(360,220)"/>
+    <wire from="(360,110)" to="(770,110)"/>
+    <wire from="(360,220)" to="(390,220)"/>
+    <wire from="(360,390)" to="(360,550)"/>
+    <wire from="(360,390)" to="(390,390)"/>
+    <wire from="(360,550)" to="(1030,550)"/>
+    <wire from="(370,240)" to="(390,240)"/>
+    <wire from="(380,350)" to="(380,370)"/>
+    <wire from="(380,350)" to="(390,350)"/>
+    <wire from="(430,230)" to="(450,230)"/>
+    <wire from="(440,310)" to="(440,350)"/>
+    <wire from="(440,350)" to="(480,350)"/>
+    <wire from="(440,370)" to="(490,370)"/>
+    <wire from="(450,230)" to="(450,330)"/>
+    <wire from="(450,330)" to="(480,330)"/>
+    <wire from="(490,350)" to="(490,360)"/>
+    <wire from="(490,360)" to="(490,370)"/>
+    <wire from="(510,340)" to="(610,340)"/>
+    <wire from="(570,360)" to="(610,360)"/>
+    <wire from="(600,380)" to="(600,410)"/>
+    <wire from="(600,380)" to="(610,380)"/>
+    <wire from="(640,400)" to="(640,440)"/>
+    <wire from="(670,340)" to="(710,340)"/>
+    <wire from="(710,330)" to="(710,340)"/>
+    <wire from="(710,330)" to="(770,330)"/>
+    <wire from="(770,110)" to="(770,330)"/>
+    <wire from="(770,330)" to="(790,330)"/>
+    <wire from="(790,330)" to="(790,340)"/>
+    <wire from="(790,340)" to="(820,340)"/>
+    <wire from="(820,340)" to="(820,350)"/>
+    <wire from="(820,350)" to="(880,350)"/>
+    <wire from="(870,370)" to="(870,410)"/>
+    <wire from="(870,370)" to="(880,370)"/>
+    <wire from="(920,360)" to="(930,360)"/>
+    <wire from="(930,350)" to="(930,360)"/>
+    <wire from="(930,350)" to="(960,350)"/>
+    <wire from="(940,390)" to="(940,450)"/>
+    <wire from="(940,390)" to="(960,390)"/>
   </circuit>
 </project>
