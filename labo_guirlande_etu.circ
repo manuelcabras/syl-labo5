@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project integrity="d863c4f0e998d8810793f1733036202d7387603a" source="4.0.0.t" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v4.0.0.t(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="incoming" val="8"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+    <tool name="Tunnel">
+      <a name="width" val="16"/>
+    </tool>
+    <tool name="Clock">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2015-02-18T14:34:16+0100"/>
+      <a name="highDuration" val="4"/>
+      <a name="integrity" val="835cd60b73ff0ed0e6f0bfa41aeb9d77093707a5"/>
+      <a name="lowDuration" val="4"/>
+      <a name="owner" val="autogen:prodis"/>
+      <a name="uuid" val="c85b2261-b58b-42a7-b8bd-52732e3cb3c1"/>
+      <a name="version" val="2.13.5"/>
+    </tool>
+    <tool name="Constant">
+      <a name="facing" val="south"/>
+      <a name="value" val="0x0"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5">
+    <tool name="LED">
+      <a name="facing" val="north"/>
+    </tool>
+  </lib>
+  <lib desc="#HDL-IP" name="6">
+    <tool name="VHDL Entity">
+      <a name="content">--------------------------------------------------------------------------------
+-- HEIG-VD, institute REDS, 1400 Yverdon-les-Bains
+-- Project :
+-- File    :
+-- Autor   :
+-- Date    :
+--
+--------------------------------------------------------------------------------
+-- Description :
+--
+--------------------------------------------------------------------------------
+
+library ieee;
+  use ieee.std_logic_1164.all;
+  --use ieee.numeric_std.all;
+
+entity VHDL_Component is
+  port(
+  ------------------------------------------------------------------------------
+  --Insert input ports below
+    horloge_i  : in  std_logic;                    -- input bit example
+    val_i      : in  std_logic_vector(3 downto 0); -- input vector example
+  ------------------------------------------------------------------------------
+  --Insert output ports below
+    max_o      : out std_logic;                    -- output bit example
+    cpt_o      : out std_logic_Vector(3 downto 0)  -- output vector example
+    );
+end VHDL_Component;
+
+--------------------------------------------------------------------------------
+--Complete your VHDL description below
+architecture type_architecture of VHDL_Component is
+
+
+begin
+
+
+end type_architecture;
+</a>
+    </tool>
+  </lib>
+  <lib desc="#TCL" name="7">
+    <tool name="TclGeneric">
+      <a name="content">library ieee;&#13;
+use ieee.std_logic_1164.all;&#13;
+&#13;
+entity TCL_Generic is&#13;
+  port(&#13;
+    --Insert input ports below&#13;
+    horloge_i  : in  std_logic;                    -- input bit example&#13;
+    val_i      : in  std_logic_vector(3 downto 0); -- input vector example&#13;
+&#13;
+	  --Insert output ports below&#13;
+    max_o      : out std_logic;                    -- output bit example&#13;
+    cpt_o      : out std_logic_Vector(3 downto 0)  -- output vector example&#13;
+  );&#13;
+end TCL_Generic;&#13;
+</a>
+    </tool>
+  </lib>
+  <lib desc="#Base" name="8">
+    <tool name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+  </lib>
+  <main name="MAXV_GUIRLANDE"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="8" map="Button2" name="Menu Tool"/>
+    <tool lib="8" map="Button3" name="Menu Tool"/>
+    <tool lib="8" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="8" name="Poke Tool"/>
+    <tool lib="8" name="Edit Tool"/>
+    <tool lib="8" name="Text Tool">
+      <a name="font" val="SansSerif plain 12"/>
+    </tool>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="labelloc" val="east"/>
+      <a name="type" val="output"/>
+    </tool>
+    <tool lib="1" name="NOT Gate">
+      <a name="date" val="2019-08-22T16:00:26+0200"/>
+      <a name="integrity" val="cfa898109b4aba90094a213c570f65e4550a2170"/>
+      <a name="owner" val="autogen:gaetan_matthey"/>
+      <a name="uuid" val="78c37fd5-99cf-4bd6-8481-92dd571ff52b"/>
+      <a name="version" val="2.11.3"/>
+    </tool>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="MAXV_GUIRLANDE">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="MAXV_GUIRLANDE"/>
+    <a name="clabelfont" val="SansSerif bold 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(210,570)" name="Splitter">
+      <a name="appear" val="right"/>
+      <a name="date" val="2019-11-04T16:40:17+0100"/>
+      <a name="facing" val="south"/>
+      <a name="integrity" val="ce9a169b616a3223180b2009291b642e8ceab038"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="683318dd-08d4-4df1-810d-16b9d3639a49"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(470,490)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2022-11-23T15:05:07+0100"/>
+      <a name="integrity" val="36c9740d348bd9fc892bc9a329774064a31325ea"/>
+      <a name="label" val="load_i"/>
+      <a name="owner" val="ghi"/>
+      <a name="uuid" val="dff13646-364d-4187-a9b2-e18d5c020c4f"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(470,570)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:39:18+0100"/>
+      <a name="integrity" val="c67ae5a8a78b2aa336bb61eb84ae86c6e3f4fc59"/>
+      <a name="label" val="switch_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="d7d0c90b-6989-40c6-9bce-0fed6077f4b4"/>
+      <a name="version" val="2.14.8.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(470,590)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:09:12+0100"/>
+      <a name="integrity" val="9e6317cf1dc45c1f29a27ebf522bf738b6135f41"/>
+      <a name="label" val="clk_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="eb37ed4a-ea38-4ecf-aee3-83a97010e278"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(470,610)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:09:12+0100"/>
+      <a name="integrity" val="f2522271c8c86a84e157eedaec6aa17d38ce0583"/>
+      <a name="label" val="nReset_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="383b39da-918f-4243-995f-2d1eb50925b7"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="1" loc="(520,610)" name="NOT Gate">
+      <a name="date" val="2026-11-18T13:35:30+0100"/>
+      <a name="integrity" val="4d60590bb4c56d8ce293ad54760a49a2249e593f"/>
+      <a name="owner" val="best_test"/>
+      <a name="uuid" val="b6507030-eece-4307-aee6-75da4fd36abf"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="5" loc="(180,600)" name="DipSwitch">
+      <a name="date" val="2019-11-04T16:40:10+0100"/>
+      <a name="integrity" val="6ce401b35c4e395f8d01a8e2be51988afd7b7a62"/>
+      <a name="label" val="entree_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="7a27d683-b689-44be-8c66-821069dd2b1f"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="5" loc="(490,410)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led0_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(510,360)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led1_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(540,310)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led2_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(570,260)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led3_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(650,260)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led4_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(680,310)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led5_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(710,360)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led6_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(730,410)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led7_o"/>
+      <a name="labelvisible" val="false"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp loc="(610,440)" name="guirlande_TOP"/>
+    <wire from="(190,590)" to="(190,600)"/>
+    <wire from="(200,590)" to="(200,600)"/>
+    <wire from="(210,550)" to="(210,570)"/>
+    <wire from="(210,550)" to="(530,550)"/>
+    <wire from="(240,470)" to="(240,600)"/>
+    <wire from="(240,470)" to="(530,470)"/>
+    <wire from="(250,530)" to="(250,600)"/>
+    <wire from="(250,530)" to="(530,530)"/>
+    <wire from="(260,510)" to="(260,600)"/>
+    <wire from="(260,510)" to="(530,510)"/>
+    <wire from="(470,490)" to="(530,490)"/>
+    <wire from="(470,570)" to="(530,570)"/>
+    <wire from="(470,590)" to="(530,590)"/>
+    <wire from="(470,610)" to="(490,610)"/>
+    <wire from="(520,610)" to="(530,610)"/>
+  </circuit>
+  <circuit name="guirlande_SIM">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="guirlande_SIM"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(210,500)" name="Clock">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-17T17:15:18+0100"/>
+      <a name="highDuration" val="16"/>
+      <a name="integrity" val="0a5274c2954b174bed5d044d2fc31fa32c6225fc"/>
+      <a name="label" val="clk_i"/>
+      <a name="lowDuration" val="16"/>
+      <a name="owner" val="best_test"/>
+      <a name="uuid" val="82456134-2cd0-4912-a031-46b96d96c533"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(210,530)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:09:12+0100"/>
+      <a name="integrity" val="f2522271c8c86a84e157eedaec6aa17d38ce0583"/>
+      <a name="label" val="reset_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="383b39da-918f-4243-995f-2d1eb50925b7"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(240,320)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:09:12+0100"/>
+      <a name="integrity" val="9e6317cf1dc45c1f29a27ebf522bf738b6135f41"/>
+      <a name="label" val="blink_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="eb37ed4a-ea38-4ecf-aee3-83a97010e278"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(240,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2022-11-23T15:05:07+0100"/>
+      <a name="integrity" val="36c9740d348bd9fc892bc9a329774064a31325ea"/>
+      <a name="label" val="load_i"/>
+      <a name="owner" val="ghi"/>
+      <a name="uuid" val="dff13646-364d-4187-a9b2-e18d5c020c4f"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(240,380)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2022-11-23T15:05:07+0100"/>
+      <a name="integrity" val="36c9740d348bd9fc892bc9a329774064a31325ea"/>
+      <a name="label" val="enable_i"/>
+      <a name="owner" val="ghi"/>
+      <a name="uuid" val="dff13646-364d-4187-a9b2-e18d5c020c4f"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(240,410)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2022-11-23T15:05:07+0100"/>
+      <a name="integrity" val="36c9740d348bd9fc892bc9a329774064a31325ea"/>
+      <a name="label" val="right_nLeft_i"/>
+      <a name="owner" val="ghi"/>
+      <a name="uuid" val="dff13646-364d-4187-a9b2-e18d5c020c4f"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(240,440)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:39:18+0100"/>
+      <a name="integrity" val="c67ae5a8a78b2aa336bb61eb84ae86c6e3f4fc59"/>
+      <a name="label" val="speed_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="d7d0c90b-6989-40c6-9bce-0fed6077f4b4"/>
+      <a name="version" val="2.14.8.t"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(240,470)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-11-04T16:39:18+0100"/>
+      <a name="integrity" val="c67ae5a8a78b2aa336bb61eb84ae86c6e3f4fc59"/>
+      <a name="label" val="val_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="d7d0c90b-6989-40c6-9bce-0fed6077f4b4"/>
+      <a name="version" val="2.14.8.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="5" loc="(430,330)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led0_o"/>
+      <a name="labelloc" val="south"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(450,280)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led1_o"/>
+      <a name="labelloc" val="west"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(480,230)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led2_o"/>
+      <a name="labelloc" val="west"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(510,180)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led3_o"/>
+      <a name="labelloc" val="west"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(590,180)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led4_o"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(620,230)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led5_o"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(650,280)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led6_o"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="5" loc="(670,330)" name="LED">
+      <a name="date" val="2025-11-24T16:35:16+0100"/>
+      <a name="facing" val="north"/>
+      <a name="integrity" val="9175a962b056acbe103e14b994ca6368d12dbe96"/>
+      <a name="label" val="led7_o"/>
+      <a name="labelloc" val="south"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="b8cefd02-0548-4130-9322-33ae43aa0145"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp loc="(550,360)" name="guirlande_TOP"/>
+    <wire from="(210,500)" to="(250,500)"/>
+    <wire from="(210,530)" to="(470,530)"/>
+    <wire from="(240,320)" to="(370,320)"/>
+    <wire from="(240,350)" to="(350,350)"/>
+    <wire from="(240,380)" to="(330,380)"/>
+    <wire from="(240,410)" to="(310,410)"/>
+    <wire from="(240,440)" to="(290,440)"/>
+    <wire from="(240,470)" to="(270,470)"/>
+    <wire from="(250,500)" to="(250,510)"/>
+    <wire from="(250,510)" to="(470,510)"/>
+    <wire from="(270,470)" to="(270,490)"/>
+    <wire from="(270,490)" to="(470,490)"/>
+    <wire from="(290,440)" to="(290,470)"/>
+    <wire from="(290,470)" to="(470,470)"/>
+    <wire from="(310,410)" to="(310,450)"/>
+    <wire from="(310,450)" to="(470,450)"/>
+    <wire from="(330,380)" to="(330,430)"/>
+    <wire from="(330,430)" to="(470,430)"/>
+    <wire from="(350,350)" to="(350,410)"/>
+    <wire from="(350,410)" to="(470,410)"/>
+    <wire from="(370,320)" to="(370,390)"/>
+    <wire from="(370,390)" to="(470,390)"/>
+  </circuit>
+  <circuit name="guirlande_TOP">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="guirlande_TOP"/>
+    <a name="clabelfont" val="SansSerif bold 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect height="3" stroke="none" width="10" x="130" y="329"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="334">blink_i</text>
+      <rect height="3" stroke="none" width="10" x="130" y="349"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="354">load_i</text>
+      <rect height="3" stroke="none" width="10" x="130" y="369"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="374">enable_i</text>
+      <rect height="3" stroke="none" width="10" x="130" y="389"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="394">right_nLeft_i</text>
+      <rect height="4" stroke="none" width="10" x="130" y="408"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="414">speed_i</text>
+      <rect height="4" stroke="none" width="10" x="130" y="428"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="434">val_i</text>
+      <rect height="3" stroke="none" width="10" x="130" y="449"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="454">clk_i</text>
+      <rect height="3" stroke="none" width="10" x="130" y="469"/>
+      <text dominant-baseline="central" fill="#404040" font-family="Courier 10 Pitch" font-size="12" text-anchor="start" x="145" y="474">rst_i</text>
+      <rect fill="none" height="160" stroke="#000000" stroke-width="2" width="140" x="140" y="320"/>
+      <rect fill="#a3602c" height="51" stroke="none" width="60" x="180" y="270"/>
+      <polygon fill="#167d24" points="91,270 329,270 287,240 260,219 308,219 271,190 248,169 279,169 241,137 224,120 249,120 228,102 210,81 192,101 170,120 196,120 179,137 141,169 172,169 149,190 112,219 161,219 132,241" stroke="#000000"/>
+      <polygon fill="#b8001f" points="263,221 246,229 218,239 184,247 152,251 129,250 121,249 114,254 124,255 148,256 166,255 187,251 216,244 234,239 261,228 269,225" stroke="none"/>
+      <polygon fill="#b8001f" points="252,173 252,173 233,178 195,185 162,190 162,190 149,190 143,195 158,195 158,195 179,192 198,189 218,185 235,182 257,176 256,176" stroke="none"/>
+      <polygon fill="#b8001f" points="234,131 234,131 218,139 199,145 180,150 180,150 159,153 153,158 167,156 167,156 185,153 185,153 202,149 221,143 238,134 238,134" stroke="none"/>
+      <polygon fill="#b8001f" points="219,92 219,92 219,92 211,96 202,99 202,99 192,101 186,106 198,104 198,104 198,104 198,104 207,102 215,99 222,95 222,95" stroke="none"/>
+      <polygon fill="#ffd040" points="194,91 210,53 226,91 188,67 232,67" stroke="none"/>
+      <polygon fill="#ffd040" points="199,67 216,67 220,73 217,81 201,80" stroke="none"/>
+      <circ-anchor facing="east" x="210" y="300"/>
+      <circ-port dir="in" pin="150,190" x="130" y="330"/>
+      <circ-port dir="in" pin="150,260" x="130" y="350"/>
+      <circ-port dir="in" pin="150,320" x="130" y="370"/>
+      <circ-port dir="in" pin="150,370" x="130" y="390"/>
+      <circ-port dir="in" pin="150,430" x="130" y="410"/>
+      <circ-port dir="in" pin="150,480" x="130" y="430"/>
+      <circ-port dir="in" pin="150,540" x="130" y="450"/>
+      <circ-port dir="in" pin="150,590" x="130" y="470"/>
+      <circ-port dir="out" pin="930,260" x="90" y="270"/>
+      <circ-port dir="out" pin="930,290" x="110" y="220"/>
+      <circ-port dir="out" pin="930,320" x="140" y="170"/>
+      <circ-port dir="out" pin="930,350" x="170" y="120"/>
+      <circ-port dir="out" pin="930,380" x="250" y="120"/>
+      <circ-port dir="out" pin="930,410" x="280" y="170"/>
+      <circ-port dir="out" pin="930,440" x="310" y="220"/>
+      <circ-port dir="out" pin="930,470" x="330" y="270"/>
+    </appear>
+    <comp lib="0" loc="(150,190)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2024-12-12T09:56:40+0100"/>
+      <a name="integrity" val="0bf088ce70b206b94a93f8aa7ba185f7310098ce"/>
+      <a name="label" val="blink_i"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="1796f55c-0641-472b-a901-ac7bc9908fa7"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-08-22T16:14:24+0200"/>
+      <a name="integrity" val="7c8e3e54474bc143f0a5ed7159b3376a9b9f7429"/>
+      <a name="label" val="load_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="ddd57fc6-17c8-4a63-ba6a-9af17661feb9"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,320)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-08-22T16:14:24+0200"/>
+      <a name="integrity" val="eb14f05954659aa38658f58b9c3e7bd055115369"/>
+      <a name="label" val="enable_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="24208cca-eeaf-4be7-bda7-c2cc4a1e2043"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,370)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-08-22T16:14:24+0200"/>
+      <a name="integrity" val="1e61fa95e6252281f77c503577068c0726fe2032"/>
+      <a name="label" val="right_nLeft_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="8b79522d-33ab-4ecf-a632-43fff07fcb92"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,430)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-08-22T16:14:24+0200"/>
+      <a name="integrity" val="d5b3959bee1f8e9f9969bc12822c6968daf7b2be"/>
+      <a name="label" val="speed_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="6fc81351-3f58-4ac5-86ca-374995c22a07"/>
+      <a name="version" val="2.14.8.t"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(150,480)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2024-12-12T09:57:10+0100"/>
+      <a name="integrity" val="f36f6d34bf5ce1284f49ecd56987bb2bf5fb4fed"/>
+      <a name="label" val="val_i"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="d6a045a8-3784-4097-b124-6609c3990581"/>
+      <a name="version" val="2.16.8.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(150,540)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-26T13:31:38+0100"/>
+      <a name="integrity" val="0220aa931022cd5af98e86e1824c20e2cc4d8dca"/>
+      <a name="label" val="clk_i"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="31b657db-4ffe-40e6-8bd4-99240788ed99"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,590)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2019-08-22T16:14:24+0200"/>
+      <a name="integrity" val="092ba83d49be9b553ce9a86439dd3dca7f7a4f21"/>
+      <a name="label" val="rst_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="24aa08ac-7f74-495f-9701-523664a825c9"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(830,400)" name="Splitter">
+      <a name="date" val="2026-11-25T18:11:24+0100"/>
+      <a name="fanout" val="8"/>
+      <a name="incoming" val="8"/>
+      <a name="integrity" val="cc9d678c90f619a8a703fde7e66ea22183857e99"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="f80cd34b-0f28-4080-bf0e-73e628ce429a"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(930,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led0_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led1_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,320)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led2_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,350)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led3_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,380)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led4_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,410)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led5_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,440)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led6_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(930,470)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:59:59+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="a5f198c032fb6611e82027a6c85f45d47cad7c67"/>
+      <a name="label" val="led7_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp loc="(680,450)" name="timer_28b"/>
+    <comp loc="(740,220)" name="chenillard"/>
+    <wire from="(150,190)" to="(470,190)"/>
+    <wire from="(150,260)" to="(420,260)"/>
+    <wire from="(150,320)" to="(190,320)"/>
+    <wire from="(150,370)" to="(220,370)"/>
+    <wire from="(150,540)" to="(460,540)"/>
+    <wire from="(190,240)" to="(190,320)"/>
+    <wire from="(190,240)" to="(530,240)"/>
+    <wire from="(220,280)" to="(220,370)"/>
+    <wire from="(220,280)" to="(530,280)"/>
+    <wire from="(420,220)" to="(420,260)"/>
+    <wire from="(420,220)" to="(530,220)"/>
+    <wire from="(460,320)" to="(460,510)"/>
+    <wire from="(460,320)" to="(530,320)"/>
+    <wire from="(460,510)" to="(460,540)"/>
+    <wire from="(460,510)" to="(530,510)"/>
+    <wire from="(470,190)" to="(470,260)"/>
+    <wire from="(470,260)" to="(530,260)"/>
+    <wire from="(740,220)" to="(740,400)"/>
+    <wire from="(740,400)" to="(830,400)"/>
+    <wire from="(850,260)" to="(850,320)"/>
+    <wire from="(850,260)" to="(930,260)"/>
+    <wire from="(850,330)" to="(860,330)"/>
+    <wire from="(850,340)" to="(870,340)"/>
+    <wire from="(850,350)" to="(930,350)"/>
+    <wire from="(850,360)" to="(880,360)"/>
+    <wire from="(850,370)" to="(870,370)"/>
+    <wire from="(850,380)" to="(860,380)"/>
+    <wire from="(850,390)" to="(850,470)"/>
+    <wire from="(850,470)" to="(920,470)"/>
+    <wire from="(860,290)" to="(860,330)"/>
+    <wire from="(860,290)" to="(930,290)"/>
+    <wire from="(860,380)" to="(860,440)"/>
+    <wire from="(860,440)" to="(930,440)"/>
+    <wire from="(870,320)" to="(870,340)"/>
+    <wire from="(870,320)" to="(930,320)"/>
+    <wire from="(870,370)" to="(870,410)"/>
+    <wire from="(870,410)" to="(930,410)"/>
+    <wire from="(880,360)" to="(880,380)"/>
+    <wire from="(880,380)" to="(930,380)"/>
+  </circuit>
+  <circuit name="chenillard">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="chenillard"/>
+    <a name="clabelfont" val="SansSerif bold 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(130,210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-25T17:20:07+0100"/>
+      <a name="integrity" val="c8a647ed1e4f2d52496cb2acb8b6a2d518316b43"/>
+      <a name="label" val="load_i"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="3ae17b4c-0d8f-4f26-8add-4c65f83d7935"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(130,250)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-25T17:19:52+0100"/>
+      <a name="integrity" val="86a6fbbb03c6dff8377d006b963d0989ba830fda"/>
+      <a name="label" val="en_i"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="4418cac7-83f7-4261-ab6d-9993a9153d72"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(130,290)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-25T17:19:56+0100"/>
+      <a name="integrity" val="21829c78975e85639afaab4149de291127852c36"/>
+      <a name="label" val="blink_i"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="9d8d68c2-602c-4c47-9a02-eea70a825e54"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(130,330)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-25T17:19:59+0100"/>
+      <a name="integrity" val="6ec3b49e2b702e4a9e3fedee71d3707049861725"/>
+      <a name="label" val="right_n_left_i"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="6f3917cf-e108-4053-949c-d5956bbe5320"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(130,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2026-11-25T17:20:13+0100"/>
+      <a name="integrity" val="dc154ebba6eea06d6e5b2232d90746b56745a2dc"/>
+      <a name="label" val="val_i"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="879a577c-6282-4009-b586-998efe419687"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(130,480)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-25T09:43:31+0100"/>
+      <a name="integrity" val="474573f6ac6aa7357ad72d821701c92bf7670be2"/>
+      <a name="label" val="clk_i"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="6b6f5f8e-e0ce-4a13-bac4-ce5d3ed0f34b"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(130,510)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:45:22+0100"/>
+      <a name="integrity" val="832a19a481fb6b7bb2a32ff3b20d390c243ff12b"/>
+      <a name="label" val="rst_i"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="uuid" val="183cffc2-0e8c-473c-8977-ebbb33a7a596"/>
+      <a name="version" val="2.16.8.t"/>
+    </comp>
+    <comp lib="0" loc="(600,330)" name="Constant"/>
+    <comp lib="0" loc="(740,330)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2025-11-20T10:47:47+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="82ac518ae8d7137d65a0fe95a25553f057eb37f8"/>
+      <a name="label" val="leds_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="basilecuneo"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="da4ac305-0042-4100-9c0c-51a0ac33449d"/>
+      <a name="version" val="2.16.8.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(390,320)" name="Multiplexer">
+      <a name="date" val="2026-11-25T17:32:56+0100"/>
+      <a name="integrity" val="ea0f3f50754c68e2d8a528cf1ace475d6316c95e"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="selloc" val="tr"/>
+      <a name="uuid" val="055677ae-1bee-497e-9e18-78ac36237957"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="2" loc="(450,280)" name="Multiplexer">
+      <a name="date" val="2026-11-25T17:32:49+0100"/>
+      <a name="integrity" val="533ced95a2668d23f6d318d64f21f36be5c90afc"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="selloc" val="tr"/>
+      <a name="uuid" val="343ae047-eaf1-4291-aa78-411d2b19160f"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="2" loc="(550,240)" name="Multiplexer">
+      <a name="date" val="2026-11-25T17:32:44+0100"/>
+      <a name="integrity" val="c8738809a8f804d1bca3e3fe65dfb8f3d64814b7"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="selloc" val="tr"/>
+      <a name="uuid" val="c84eeea2-bd36-4cfd-8340-3324c6f37179"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="4" loc="(630,280)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="date" val="2026-11-25T17:22:36+0100"/>
+      <a name="integrity" val="4c7139f887f9b93bc9cb548689ae9b26e28b108a"/>
+      <a name="owner" val="manuel_cabras"/>
+      <a name="uuid" val="5ffdfb8a-b6f4-4fc0-bd78-e1282a770b3c"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
+    <wire from="(130,210)" to="(530,210)"/>
+    <wire from="(130,250)" to="(430,250)"/>
+    <wire from="(130,290)" to="(370,290)"/>
+    <wire from="(130,330)" to="(150,330)"/>
+    <wire from="(150,310)" to="(150,330)"/>
+    <wire from="(150,310)" to="(360,310)"/>
+    <wire from="(370,290)" to="(370,300)"/>
+    <wire from="(390,320)" to="(400,320)"/>
+    <wire from="(400,290)" to="(400,320)"/>
+    <wire from="(400,290)" to="(420,290)"/>
+    <wire from="(430,250)" to="(430,260)"/>
+    <wire from="(450,280)" to="(460,280)"/>
+    <wire from="(460,230)" to="(460,280)"/>
+    <wire from="(460,230)" to="(520,230)"/>
+    <wire from="(530,210)" to="(530,220)"/>
+    <wire from="(600,330)" to="(630,330)"/>
+  </circuit>
+  <circuit name="timer_28b">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="timer_28b"/>
+    <a name="clabelfont" val="SansSerif bold 12"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(150,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:24:43+0100"/>
+      <a name="integrity" val="4d630791c65d925ebf727334ad33608019b4abd5"/>
+      <a name="label" val="value_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="463381fb-7459-4a8c-ade6-30b5170b55b9"/>
+      <a name="version" val="2.14.8.t"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="0" loc="(150,340)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:24:43+0100"/>
+      <a name="integrity" val="a6302a1066d603a627549a00b582a60ca5226d5e"/>
+      <a name="label" val="en_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="7464f163-ae66-4735-9677-6d1e2b75747e"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,370)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-23T10:06:01+0100"/>
+      <a name="integrity" val="099e6e1b1b06a8be5f7d0602ec95bb7d8eef8248"/>
+      <a name="label" val="load_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="22e551aa-56e5-4736-8303-710e87475f87"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,410)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:24:43+0100"/>
+      <a name="integrity" val="70a1425817b4e450e737777bc7fba549bf2b7be7"/>
+      <a name="label" val="clk_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="9b006800-6245-4b2d-9ef6-2530fc4741ab"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(150,440)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:24:43+0100"/>
+      <a name="integrity" val="6da5cad8f8f6d9d0253da1d0cdb1268b626a23c8"/>
+      <a name="label" val="reset_i"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="uuid" val="f324df5c-a359-43e0-a729-2c88fd9a0f84"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <comp lib="0" loc="(170,260)" name="Tunnel">
+      <a name="label" val="val"/>
+      <a name="width" val="28"/>
+    </comp>
+    <comp lib="0" loc="(970,330)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="date" val="2020-11-20T15:38:50+0100"/>
+      <a name="facing" val="west"/>
+      <a name="integrity" val="e74036dd05d0c9e2359894938b010be9cca95371"/>
+      <a name="label" val="done_o"/>
+      <a name="labelloc" val="east"/>
+      <a name="owner" val="gaetan_matthey"/>
+      <a name="type" val="output"/>
+      <a name="uuid" val="115aeb22-8485-4e40-a7e0-d0a99aa0b7c9"/>
+      <a name="version" val="2.14.8.t"/>
+    </comp>
+    <wire from="(150,260)" to="(170,260)"/>
+  </circuit>
+</project>
