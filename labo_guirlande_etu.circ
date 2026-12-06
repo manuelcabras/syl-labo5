@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project integrity="d4f75b56796b7102e5c5c7393cddc6d61dc77267" source="4.0.0.t" version="1.0">
+<project integrity="ab3c231bf07c7ed99dd54a84e6eb0e76d3cd4e02" source="4.0.0.t" version="1.0">
   This file is intended to be loaded by Logisim-evolution v4.0.0.t(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
@@ -747,7 +747,7 @@ end TCL_Generic;&#13;
     <comp loc="(600,480)" name="timer_28b"/>
     <comp loc="(820,230)" name="chenillard"/>
     <wire from="(150,190)" to="(470,190)"/>
-    <wire from="(150,260)" to="(420,260)"/>
+    <wire from="(150,260)" to="(170,260)"/>
     <wire from="(150,320)" to="(190,320)"/>
     <wire from="(150,370)" to="(220,370)"/>
     <wire from="(150,430)" to="(250,430)"/>
@@ -755,6 +755,8 @@ end TCL_Generic;&#13;
     <wire from="(150,540)" to="(450,540)"/>
     <wire from="(150,590)" to="(410,590)"/>
     <wire from="(160,460)" to="(160,480)"/>
+    <wire from="(170,220)" to="(170,260)"/>
+    <wire from="(170,220)" to="(610,220)"/>
     <wire from="(190,240)" to="(190,320)"/>
     <wire from="(190,240)" to="(610,240)"/>
     <wire from="(220,280)" to="(220,370)"/>
@@ -774,12 +776,12 @@ end TCL_Generic;&#13;
     <wire from="(370,390)" to="(370,410)"/>
     <wire from="(370,390)" to="(380,390)"/>
     <wire from="(400,310)" to="(400,360)"/>
-    <wire from="(410,520)" to="(410,590)"/>
+    <wire from="(410,520)" to="(410,560)"/>
     <wire from="(410,520)" to="(450,520)"/>
+    <wire from="(410,560)" to="(410,590)"/>
+    <wire from="(410,560)" to="(450,560)"/>
     <wire from="(410,590)" to="(410,600)"/>
     <wire from="(410,600)" to="(610,600)"/>
-    <wire from="(420,220)" to="(420,260)"/>
-    <wire from="(420,220)" to="(610,220)"/>
     <wire from="(420,380)" to="(430,380)"/>
     <wire from="(430,380)" to="(430,480)"/>
     <wire from="(430,480)" to="(450,480)"/>
@@ -809,7 +811,7 @@ end TCL_Generic;&#13;
     <wire from="(850,370)" to="(870,370)"/>
     <wire from="(850,380)" to="(860,380)"/>
     <wire from="(850,390)" to="(850,470)"/>
-    <wire from="(850,470)" to="(920,470)"/>
+    <wire from="(850,470)" to="(930,470)"/>
     <wire from="(860,290)" to="(860,330)"/>
     <wire from="(860,290)" to="(930,290)"/>
     <wire from="(860,380)" to="(860,440)"/>
