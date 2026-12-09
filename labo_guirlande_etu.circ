@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project integrity="ab3c231bf07c7ed99dd54a84e6eb0e76d3cd4e02" source="4.0.0.t" version="1.0">
+<project integrity="945b4b1027ffb983606c8b12c8d53ea2fad36f92" source="4.0.0.t" version="1.0">
   This file is intended to be loaded by Logisim-evolution v4.0.0.t(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
@@ -910,7 +910,7 @@ end TCL_Generic;&#13;
       <a name="uuid" val="b49a33c3-2d13-4a50-9175-cb20dfc14a5b"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
-    <comp lib="0" loc="(320,380)" name="Splitter">
+    <comp lib="0" loc="(280,380)" name="Splitter">
       <a name="appear" val="right"/>
       <a name="date" val="2026-12-02T16:41:27+0100"/>
       <a name="facing" val="south"/>
@@ -921,7 +921,7 @@ end TCL_Generic;&#13;
       <a name="uuid" val="c432cd01-5100-4d32-a84f-31d98b6b1a92"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
-    <comp lib="0" loc="(340,380)" name="Splitter">
+    <comp lib="0" loc="(300,380)" name="Splitter">
       <a name="date" val="2026-12-02T16:41:40+0100"/>
       <a name="facing" val="south"/>
       <a name="fanout" val="8"/>
@@ -931,7 +931,7 @@ end TCL_Generic;&#13;
       <a name="uuid" val="447c3dc6-220f-4693-8e80-43e009dc645c"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
-    <comp lib="0" loc="(600,330)" name="Constant"/>
+    <comp lib="0" loc="(620,330)" name="Constant"/>
     <comp lib="0" loc="(740,330)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="date" val="2025-11-20T10:47:47+0100"/>
@@ -945,7 +945,15 @@ end TCL_Generic;&#13;
       <a name="version" val="2.16.8.t"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="2" loc="(330,340)" name="Multiplexer">
+    <comp lib="1" loc="(350,330)" name="NOT Gate">
+      <a name="date" val="2026-12-09T10:03:45+0100"/>
+      <a name="integrity" val="0bee495b7a82cf4ec73058c7f4ed62ce71c51ecb"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="0ed95c47-ba93-4f7f-b864-78b1d0164800"/>
+      <a name="version" val="4.0.0.t"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(290,340)" name="Multiplexer">
       <a name="date" val="2026-12-02T16:51:50+0100"/>
       <a name="facing" val="north"/>
       <a name="integrity" val="69e5f46f12a9bd5806276a41d5eb3488393d5ca6"/>
@@ -989,8 +997,10 @@ end TCL_Generic;&#13;
       <a name="uuid" val="5ffdfb8a-b6f4-4fc0-bd78-e1282a770b3c"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
-    <wire from="(10,270)" to="(10,400)"/>
+    <wire from="(10,270)" to="(10,310)"/>
     <wire from="(10,270)" to="(40,270)"/>
+    <wire from="(10,310)" to="(10,400)"/>
+    <wire from="(10,310)" to="(280,310)"/>
     <wire from="(10,400)" to="(170,400)"/>
     <wire from="(130,420)" to="(150,420)"/>
     <wire from="(130,480)" to="(140,480)"/>
@@ -1000,65 +1010,68 @@ end TCL_Generic;&#13;
     <wire from="(150,210)" to="(530,210)"/>
     <wire from="(150,250)" to="(430,250)"/>
     <wire from="(150,290)" to="(370,290)"/>
-    <wire from="(150,330)" to="(310,330)"/>
+    <wire from="(150,330)" to="(270,330)"/>
     <wire from="(150,420)" to="(150,490)"/>
     <wire from="(150,490)" to="(640,490)"/>
-    <wire from="(190,410)" to="(250,410)"/>
-    <wire from="(190,420)" to="(260,420)"/>
-    <wire from="(190,430)" to="(270,430)"/>
-    <wire from="(190,440)" to="(280,440)"/>
-    <wire from="(190,450)" to="(290,450)"/>
-    <wire from="(190,460)" to="(300,460)"/>
-    <wire from="(190,470)" to="(310,470)"/>
-    <wire from="(190,480)" to="(240,480)"/>
-    <wire from="(240,400)" to="(240,480)"/>
-    <wire from="(240,480)" to="(410,480)"/>
-    <wire from="(250,400)" to="(250,410)"/>
-    <wire from="(250,410)" to="(420,410)"/>
-    <wire from="(260,400)" to="(260,420)"/>
-    <wire from="(260,420)" to="(350,420)"/>
-    <wire from="(270,400)" to="(270,430)"/>
-    <wire from="(270,430)" to="(360,430)"/>
-    <wire from="(280,400)" to="(280,440)"/>
-    <wire from="(280,440)" to="(370,440)"/>
-    <wire from="(290,400)" to="(290,450)"/>
-    <wire from="(290,450)" to="(380,450)"/>
-    <wire from="(300,400)" to="(300,460)"/>
-    <wire from="(300,460)" to="(390,460)"/>
-    <wire from="(310,330)" to="(310,360)"/>
-    <wire from="(310,400)" to="(310,470)"/>
-    <wire from="(310,470)" to="(400,470)"/>
-    <wire from="(320,370)" to="(320,380)"/>
-    <wire from="(330,310)" to="(330,340)"/>
-    <wire from="(330,310)" to="(360,310)"/>
-    <wire from="(340,370)" to="(340,380)"/>
-    <wire from="(350,400)" to="(350,420)"/>
-    <wire from="(360,400)" to="(360,430)"/>
+    <wire from="(190,410)" to="(210,410)"/>
+    <wire from="(190,420)" to="(220,420)"/>
+    <wire from="(190,430)" to="(230,430)"/>
+    <wire from="(190,440)" to="(240,440)"/>
+    <wire from="(190,450)" to="(250,450)"/>
+    <wire from="(190,460)" to="(260,460)"/>
+    <wire from="(190,470)" to="(270,470)"/>
+    <wire from="(190,480)" to="(200,480)"/>
+    <wire from="(200,400)" to="(200,480)"/>
+    <wire from="(200,480)" to="(370,480)"/>
+    <wire from="(210,400)" to="(210,410)"/>
+    <wire from="(210,410)" to="(380,410)"/>
+    <wire from="(220,400)" to="(220,420)"/>
+    <wire from="(220,420)" to="(310,420)"/>
+    <wire from="(230,400)" to="(230,430)"/>
+    <wire from="(230,430)" to="(320,430)"/>
+    <wire from="(240,400)" to="(240,440)"/>
+    <wire from="(240,440)" to="(330,440)"/>
+    <wire from="(250,400)" to="(250,450)"/>
+    <wire from="(250,450)" to="(340,450)"/>
+    <wire from="(260,400)" to="(260,460)"/>
+    <wire from="(260,460)" to="(350,460)"/>
+    <wire from="(270,330)" to="(270,360)"/>
+    <wire from="(270,400)" to="(270,470)"/>
+    <wire from="(270,470)" to="(360,470)"/>
+    <wire from="(280,310)" to="(280,330)"/>
+    <wire from="(280,330)" to="(320,330)"/>
+    <wire from="(280,370)" to="(280,380)"/>
+    <wire from="(290,310)" to="(290,340)"/>
+    <wire from="(290,310)" to="(360,310)"/>
+    <wire from="(300,370)" to="(300,380)"/>
+    <wire from="(310,400)" to="(310,420)"/>
+    <wire from="(320,400)" to="(320,430)"/>
+    <wire from="(330,400)" to="(330,440)"/>
+    <wire from="(340,400)" to="(340,450)"/>
+    <wire from="(350,330)" to="(360,330)"/>
+    <wire from="(350,400)" to="(350,460)"/>
+    <wire from="(360,400)" to="(360,470)"/>
     <wire from="(370,290)" to="(370,300)"/>
-    <wire from="(370,400)" to="(370,440)"/>
-    <wire from="(380,400)" to="(380,450)"/>
+    <wire from="(370,400)" to="(370,480)"/>
+    <wire from="(380,400)" to="(380,410)"/>
     <wire from="(390,320)" to="(400,320)"/>
-    <wire from="(390,400)" to="(390,460)"/>
     <wire from="(40,170)" to="(40,270)"/>
     <wire from="(40,170)" to="(690,170)"/>
     <wire from="(40,270)" to="(420,270)"/>
     <wire from="(400,290)" to="(400,320)"/>
     <wire from="(400,290)" to="(420,290)"/>
-    <wire from="(400,400)" to="(400,470)"/>
-    <wire from="(410,400)" to="(410,480)"/>
-    <wire from="(420,400)" to="(420,410)"/>
     <wire from="(430,250)" to="(430,260)"/>
     <wire from="(450,280)" to="(460,280)"/>
     <wire from="(460,230)" to="(460,280)"/>
     <wire from="(460,230)" to="(520,230)"/>
-    <wire from="(510,250)" to="(510,280)"/>
+    <wire from="(510,250)" to="(510,270)"/>
     <wire from="(510,250)" to="(520,250)"/>
-    <wire from="(510,280)" to="(580,280)"/>
+    <wire from="(510,270)" to="(600,270)"/>
     <wire from="(530,210)" to="(530,220)"/>
     <wire from="(550,240)" to="(630,240)"/>
-    <wire from="(580,280)" to="(580,390)"/>
-    <wire from="(580,390)" to="(640,390)"/>
-    <wire from="(600,330)" to="(630,330)"/>
+    <wire from="(600,270)" to="(600,390)"/>
+    <wire from="(600,390)" to="(640,390)"/>
+    <wire from="(620,330)" to="(630,330)"/>
     <wire from="(630,240)" to="(630,310)"/>
     <wire from="(630,350)" to="(630,380)"/>
     <wire from="(630,380)" to="(650,380)"/>
