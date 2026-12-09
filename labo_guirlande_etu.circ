@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project integrity="945b4b1027ffb983606c8b12c8d53ea2fad36f92" source="4.0.0.t" version="1.0">
+<project integrity="e4ea39bdc7aea2d7d32db5c27e48210e8e2160ac" source="4.0.0.t" version="1.0">
   This file is intended to be loaded by Logisim-evolution v4.0.0.t(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
@@ -612,6 +612,12 @@ end TCL_Generic;&#13;
       <a name="uuid" val="24aa08ac-7f74-495f-9701-523664a825c9"/>
       <a name="version" val="2.14.8.t"/>
     </comp>
+    <comp lib="0" loc="(160,320)" name="Tunnel">
+      <a name="label" val="en_i"/>
+    </comp>
+    <comp lib="0" loc="(190,590)" name="Tunnel">
+      <a name="label" val="rst_i"/>
+    </comp>
     <comp lib="0" loc="(320,350)" name="Constant">
       <a name="value" val="0x3"/>
       <a name="width" val="28"/>
@@ -628,7 +634,26 @@ end TCL_Generic;&#13;
       <a name="value" val="0x3938700"/>
       <a name="width" val="28"/>
     </comp>
+    <comp lib="0" loc="(410,120)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="en_i"/>
+    </comp>
+    <comp lib="0" loc="(420,560)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="rst_i"/>
+    </comp>
     <comp lib="0" loc="(430,500)" name="Constant"/>
+    <comp lib="0" loc="(440,160)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="done_o"/>
+    </comp>
+    <comp lib="0" loc="(580,370)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="rst_i"/>
+    </comp>
+    <comp lib="0" loc="(630,480)" name="Tunnel">
+      <a name="label" val="done_o"/>
+    </comp>
     <comp lib="0" loc="(830,400)" name="Splitter">
       <a name="date" val="2026-11-25T18:11:24+0100"/>
       <a name="fanout" val="8"/>
@@ -734,6 +759,13 @@ end TCL_Generic;&#13;
       <a name="uuid" val="bc274ed8-3dab-4a46-b127-4c63ebe8a58a"/>
       <a name="version" val="2.16.8.t"/>
     </comp>
+    <comp lib="1" loc="(510,140)" name="AND Gate">
+      <a name="date" val="2026-12-09T16:46:55+0100"/>
+      <a name="integrity" val="423572bb7877d03e97997ab9e1a1ae0faf6f275e"/>
+      <a name="owner" val="corwin_hayslip"/>
+      <a name="uuid" val="c72d1982-da3e-4a0b-bb1f-650bafe3e08e"/>
+      <a name="version" val="4.0.0.t"/>
+    </comp>
     <comp lib="2" loc="(420,380)" name="Multiplexer">
       <a name="date" val="2026-12-02T17:56:44+0100"/>
       <a name="integrity" val="fdee5a3003347e0de691d370af0a4e3f6c1852bd"/>
@@ -748,17 +780,15 @@ end TCL_Generic;&#13;
     <comp loc="(820,230)" name="chenillard"/>
     <wire from="(150,190)" to="(470,190)"/>
     <wire from="(150,260)" to="(170,260)"/>
-    <wire from="(150,320)" to="(190,320)"/>
+    <wire from="(150,320)" to="(160,320)"/>
     <wire from="(150,370)" to="(220,370)"/>
     <wire from="(150,430)" to="(250,430)"/>
     <wire from="(150,480)" to="(160,480)"/>
-    <wire from="(150,540)" to="(450,540)"/>
-    <wire from="(150,590)" to="(410,590)"/>
+    <wire from="(150,540)" to="(380,540)"/>
+    <wire from="(150,590)" to="(190,590)"/>
     <wire from="(160,460)" to="(160,480)"/>
     <wire from="(170,220)" to="(170,260)"/>
     <wire from="(170,220)" to="(610,220)"/>
-    <wire from="(190,240)" to="(190,320)"/>
-    <wire from="(190,240)" to="(610,240)"/>
     <wire from="(220,280)" to="(220,370)"/>
     <wire from="(220,280)" to="(610,280)"/>
     <wire from="(240,290)" to="(240,390)"/>
@@ -775,31 +805,39 @@ end TCL_Generic;&#13;
     <wire from="(370,360)" to="(380,360)"/>
     <wire from="(370,390)" to="(370,410)"/>
     <wire from="(370,390)" to="(380,390)"/>
+    <wire from="(380,430)" to="(380,540)"/>
+    <wire from="(380,430)" to="(540,430)"/>
+    <wire from="(380,540)" to="(450,540)"/>
     <wire from="(400,310)" to="(400,360)"/>
-    <wire from="(410,520)" to="(410,560)"/>
-    <wire from="(410,520)" to="(450,520)"/>
-    <wire from="(410,560)" to="(410,590)"/>
-    <wire from="(410,560)" to="(450,560)"/>
-    <wire from="(410,590)" to="(410,600)"/>
-    <wire from="(410,600)" to="(610,600)"/>
+    <wire from="(410,120)" to="(460,120)"/>
     <wire from="(420,380)" to="(430,380)"/>
+    <wire from="(420,560)" to="(440,560)"/>
     <wire from="(430,380)" to="(430,480)"/>
     <wire from="(430,480)" to="(450,480)"/>
     <wire from="(430,500)" to="(450,500)"/>
+    <wire from="(440,160)" to="(460,160)"/>
+    <wire from="(440,520)" to="(440,560)"/>
+    <wire from="(440,520)" to="(450,520)"/>
+    <wire from="(440,560)" to="(450,560)"/>
     <wire from="(470,190)" to="(470,260)"/>
     <wire from="(470,260)" to="(610,260)"/>
     <wire from="(50,390)" to="(240,390)"/>
     <wire from="(50,390)" to="(50,460)"/>
     <wire from="(50,460)" to="(160,460)"/>
+    <wire from="(510,140)" to="(580,140)"/>
+    <wire from="(540,330)" to="(540,430)"/>
+    <wire from="(540,330)" to="(610,330)"/>
+    <wire from="(580,140)" to="(580,250)"/>
+    <wire from="(580,250)" to="(610,250)"/>
+    <wire from="(580,350)" to="(580,370)"/>
+    <wire from="(580,350)" to="(610,350)"/>
     <wire from="(590,290)" to="(590,310)"/>
     <wire from="(590,310)" to="(610,310)"/>
-    <wire from="(600,330)" to="(600,480)"/>
-    <wire from="(600,330)" to="(610,330)"/>
+    <wire from="(600,480)" to="(630,480)"/>
     <wire from="(610,220)" to="(610,230)"/>
-    <wire from="(610,240)" to="(610,250)"/>
     <wire from="(610,260)" to="(610,270)"/>
     <wire from="(610,280)" to="(610,290)"/>
-    <wire from="(610,350)" to="(610,600)"/>
+    <wire from="(610,330)" to="(620,330)"/>
     <wire from="(820,230)" to="(820,400)"/>
     <wire from="(820,400)" to="(830,400)"/>
     <wire from="(850,260)" to="(850,320)"/>
@@ -892,6 +930,11 @@ end TCL_Generic;&#13;
       <a name="uuid" val="6f3917cf-e108-4053-949c-d5956bbe5320"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
+    <comp lib="0" loc="(170,390)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Q"/>
+      <a name="width" val="8"/>
+    </comp>
     <comp lib="0" loc="(170,400)" name="Splitter">
       <a name="appear" val="right"/>
       <a name="bit0" val="7"/>
@@ -909,6 +952,11 @@ end TCL_Generic;&#13;
       <a name="owner" val="manuel_cabras"/>
       <a name="uuid" val="b49a33c3-2d13-4a50-9175-cb20dfc14a5b"/>
       <a name="version" val="4.0.0.t"/>
+    </comp>
+    <comp lib="0" loc="(260,310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Q"/>
+      <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(280,380)" name="Splitter">
       <a name="appear" val="right"/>
@@ -931,7 +979,17 @@ end TCL_Generic;&#13;
       <a name="uuid" val="447c3dc6-220f-4693-8e80-43e009dc645c"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
+    <comp lib="0" loc="(380,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Q"/>
+      <a name="width" val="8"/>
+    </comp>
     <comp lib="0" loc="(620,330)" name="Constant"/>
+    <comp lib="0" loc="(690,240)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Q"/>
+      <a name="width" val="8"/>
+    </comp>
     <comp lib="0" loc="(740,330)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="date" val="2025-11-20T10:47:47+0100"/>
@@ -997,11 +1055,6 @@ end TCL_Generic;&#13;
       <a name="uuid" val="5ffdfb8a-b6f4-4fc0-bd78-e1282a770b3c"/>
       <a name="version" val="4.0.0.t"/>
     </comp>
-    <wire from="(10,270)" to="(10,310)"/>
-    <wire from="(10,270)" to="(40,270)"/>
-    <wire from="(10,310)" to="(10,400)"/>
-    <wire from="(10,310)" to="(280,310)"/>
-    <wire from="(10,400)" to="(170,400)"/>
     <wire from="(130,420)" to="(150,420)"/>
     <wire from="(130,480)" to="(140,480)"/>
     <wire from="(130,510)" to="(660,510)"/>
@@ -1013,6 +1066,7 @@ end TCL_Generic;&#13;
     <wire from="(150,330)" to="(270,330)"/>
     <wire from="(150,420)" to="(150,490)"/>
     <wire from="(150,490)" to="(640,490)"/>
+    <wire from="(170,390)" to="(170,400)"/>
     <wire from="(190,410)" to="(210,410)"/>
     <wire from="(190,420)" to="(220,420)"/>
     <wire from="(190,430)" to="(230,430)"/>
@@ -1033,6 +1087,7 @@ end TCL_Generic;&#13;
     <wire from="(240,440)" to="(330,440)"/>
     <wire from="(250,400)" to="(250,450)"/>
     <wire from="(250,450)" to="(340,450)"/>
+    <wire from="(260,310)" to="(280,310)"/>
     <wire from="(260,400)" to="(260,460)"/>
     <wire from="(260,460)" to="(350,460)"/>
     <wire from="(270,330)" to="(270,360)"/>
@@ -1053,11 +1108,9 @@ end TCL_Generic;&#13;
     <wire from="(360,400)" to="(360,470)"/>
     <wire from="(370,290)" to="(370,300)"/>
     <wire from="(370,400)" to="(370,480)"/>
+    <wire from="(380,270)" to="(420,270)"/>
     <wire from="(380,400)" to="(380,410)"/>
     <wire from="(390,320)" to="(400,320)"/>
-    <wire from="(40,170)" to="(40,270)"/>
-    <wire from="(40,170)" to="(690,170)"/>
-    <wire from="(40,270)" to="(420,270)"/>
     <wire from="(400,290)" to="(400,320)"/>
     <wire from="(400,290)" to="(420,290)"/>
     <wire from="(430,250)" to="(430,260)"/>
@@ -1078,7 +1131,7 @@ end TCL_Generic;&#13;
     <wire from="(640,390)" to="(640,490)"/>
     <wire from="(650,380)" to="(650,500)"/>
     <wire from="(660,370)" to="(660,510)"/>
-    <wire from="(690,170)" to="(690,310)"/>
+    <wire from="(690,240)" to="(690,310)"/>
     <wire from="(690,310)" to="(730,310)"/>
     <wire from="(730,310)" to="(730,330)"/>
     <wire from="(730,330)" to="(740,330)"/>
